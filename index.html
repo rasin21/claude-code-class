@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="클로드 코드 처음 시작하기 · 2시간 × 4회 과정 슬라이드">
+<meta property="og:title" content="클로드 코드 처음 시작하기">
+<title>클로드 코드 처음 시작하기 · 4회 과정</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@800;900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+  :root{--bg:#000;--ink:#fff;--dim:rgba(255,255,255,.62);--line:rgba(255,255,255,.22);--accent:#FFCC33;--pink:#FF2E9A;--pink2:#FF66B8;
+    --en:"Rubik","Arial Black",sans-serif;--ko:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%;background:var(--bg);color:var(--ink);font-family:var(--ko)}
+  .stars{position:fixed;inset:0;pointer-events:none}
+  .stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--accent);opacity:0;animation:tw 4s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:0}50%{opacity:.75}}
+  main{position:relative;max-width:1100px;margin:0 auto;padding:64px 28px 56px}
+  .meta{font-size:14px;color:var(--dim)} .meta b{color:var(--ink)}
+  .h{margin-top:18px}
+  .h .o{font-family:var(--en);font-weight:900;font-size:clamp(56px,11vw,128px);line-height:.86;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:2px var(--ink);opacity:.28;white-space:nowrap}
+  .h .f{font-weight:900;font-size:clamp(30px,5vw,52px);line-height:1.1;letter-spacing:-.03em;margin-top:-.95em;color:var(--accent);text-shadow:0 0 8px #000,0 0 16px #000}
+  .h .s{margin-top:12px;font-size:17px;line-height:1.6;color:rgba(255,255,255,.86)}
+  .grid{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{border:1px solid var(--line);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;gap:10px;min-height:220px;background:rgba(255,255,255,.02)}
+  .card.open{border-color:rgba(255,204,51,.6);box-shadow:0 0 24px rgba(255,204,51,.12)}
+  .no{font-family:var(--en);font-weight:900;font-size:44px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink);opacity:.5}
+  .card.open .no{-webkit-text-stroke-color:var(--accent);opacity:1}
+  .fl{font-size:14px;font-weight:800;color:var(--accent)}
+  .fl span{font-family:var(--en);letter-spacing:.18em;font-size:11px;margin-right:8px;color:var(--dim)}
+  .tt{font-size:19px;font-weight:800;line-height:1.4;flex:1}
+  .go{align-self:flex-start;text-decoration:none;font-weight:800;font-size:15px;color:#1A0010;background:var(--pink);padding:8px 18px;border-radius:99px;box-shadow:0 0 14px rgba(255,46,154,.55);transition:background .2s}
+  .go:hover,.go:focus-visible{background:var(--pink2)}
+  .soon{align-self:flex-start;font-size:14px;color:var(--dim);border:1px dashed var(--line);padding:7px 16px;border-radius:99px}
+  .tip{margin-top:36px;font-size:14px;line-height:1.8;color:var(--dim)} .tip b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<main>
+  <div class="meta"><b>SESSION 01–04</b> &nbsp; 2시간 × 4회 · 데스크톱 앱으로 시작하는 클로드 코드</div>
+  <div class="h">
+    <div class="o">CLAUDE CODE</div>
+    <div class="f">클로드 코드 처음 시작하기</div>
+    <div class="s">AI 에이전트를 4층 건물처럼 한 층씩 쌓아 갑니다. 회차를 골라 슬라이드를 여세요.</div>
+  </div>
+  <div class="grid">
+    <div class="card open"><div class="no">01</div><div class="fl"><span>THINK</span>1층 생각</div><div class="tt">1회차 · 클로드 코드와 첫 만남</div><a class="go" href="session1/">슬라이드 열기</a></div><div class="card"><div class="no">02</div><div class="fl"><span>ACT</span>3층 실행</div><div class="tt">2회차 · 도구를 붙이고 첫 영상 편집</div><span class="soon">준비 중</span></div><div class="card"><div class="no">03</div><div class="fl"><span>CONNECT</span>2층 연결</div><div class="tt">3회차 · 연결과 모션그래픽</div><span class="soon">준비 중</span></div><div class="card"><div class="no">04</div><div class="fl"><span>HABIT</span>4층 습관</div><div class="tt">4회차 · 반복을 시스템으로</div><span class="soon">준비 중</span></div>
+  </div>
+  <p class="tip"><b>보는 법</b> 키보드 ← → 또는 화면 아래 이전/다음 버튼으로 넘깁니다. 큰 화면(PC)에서 보기를 권합니다.<br>
+  노란 점과 층, 카드는 눌러서 자세한 내용을 볼 수 있습니다.</p>
+</main>
+<script>
+const s=document.getElementById("stars");
+for(let i=0;i<60;i++){const d=document.createElement("i");d.style.left=Math.random()*100+"%";d.style.top=Math.random()*100+"%";d.style.animationDelay=(Math.random()*4).toFixed(2)+"s";s.appendChild(d);}
+</script>
+</body>
+</html>
