@@ -3,6 +3,7 @@
 수강생용 슬라이드: https://rasin21.github.io/claude-code-class/
 
 - `session1/` 1회차 · 클로드 코드와 첫 만남
+- `session2/` 2회차 · 스킬을 깔고 첫 영상 만들기
 - `session3/` 3회차 · 내 업무에 맞는 AI 팀 만들기
 - 나머지 회차는 준비 중입니다.
 
